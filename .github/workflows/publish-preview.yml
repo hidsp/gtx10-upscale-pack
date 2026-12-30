@@ -1,0 +1,25 @@
+name: Attach verified v0.1.0 downloads
+on:
+  push:
+    branches: [downloads-v0.1.0]
+    paths: [.github/workflows/publish-preview.yml]
+permissions:
+  contents: write
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the archived binaries and attach to the published release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/9638294c496e3686ed398b931639425653f9fbf2"
+          curl -fsSL --retry 3 "$base/SHA256SUMS.txt" -o SHA256SUMS.txt
+          echo "14e11ef2db0af8d4dcc49a4a0bb32868ee8a0f65f1ff984c52d5f8681077fa22  SHA256SUMS.txt" | sha256sum --check
+          while read -r digest file; do
+            curl -fsSL --retry 3 "$base/$file" -o "$file"
+          done < SHA256SUMS.txt
+          sha256sum --check SHA256SUMS.txt
+          gh release upload v0.1.0 --repo "$GITHUB_REPOSITORY" *.exe *.zip SHA256SUMS.txt
