@@ -1,5 +1,9 @@
 # GTX 10 Upscale Pack 0.1.0
 
+[**Download EXE**](https://raw.githubusercontent.com/hidsp/gtx10-upscale-pack/9638294c496e3686ed398b931639425653f9fbf2/GTX10-Upscale-Pack.exe) · [**Portable ZIP**](https://raw.githubusercontent.com/hidsp/gtx10-upscale-pack/9638294c496e3686ed398b931639425653f9fbf2/GTX10-Upscale-Pack-v0.1.0-win64.zip) · [SHA-256 checksums](https://raw.githubusercontent.com/hidsp/gtx10-upscale-pack/9638294c496e3686ed398b931639425653f9fbf2/SHA256SUMS.txt)
+
+[Source and usage](https://github.com/hidsp/gtx10-upscale-pack/tree/v0.1.0) · [Verification report](https://github.com/hidsp/gtx10-upscale-pack/blob/v0.1.0/VERIFICATION.md)
+
 **Windows x64 · Experimental preview for Le Mans Ultimate**
 
 Download **GTX10-Upscale-Pack.exe**. Use a lower-resolution SDR game window. Confirm the capture prompt and focus LMU within 15 seconds. **Ctrl + Alt + F10** stops scaling.

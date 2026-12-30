@@ -2,7 +2,7 @@
 
 **A one-pass FP32 spatial upscaler for Le Mans Ultimate.** Designed for Pascal-class GPUs with Direct3D 11. Two shader modes, no frame generation, no temporal history and no game plugin.
 
-[Download the Windows x64 EXE](https://github.com/hidsp/gtx10-upscale-pack/releases/download/v0.1.0/GTX10-Upscale-Pack.exe) · [Release notes and checksums](https://github.com/hidsp/gtx10-upscale-pack/releases/tag/v0.1.0) · [Shader source](src/spatial.hlsl) · [Validation](VERIFICATION.md)
+[Download the Windows x64 EXE](https://raw.githubusercontent.com/hidsp/gtx10-upscale-pack/9638294c496e3686ed398b931639425653f9fbf2/GTX10-Upscale-Pack.exe) · [Release notes and checksums](https://github.com/hidsp/gtx10-upscale-pack/releases/tag/v0.1.0) · [Shader source](src/spatial.hlsl) · [Validation](VERIFICATION.md)
 
 > **Experimental preview.** Windows Graphics Capture can introduce latency or conflict with an anti-cheat policy. There is no approval from EAC, the developer or other games. Only use capture where expressly permitted. For racing, start with native output or driver scaling if available. The program and its shaders are unsigned.
 
