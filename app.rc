@@ -1,0 +1,21 @@
+#include <windows.h>
+1 24 "app.manifest"
+10 ICON "app.ico"
+101 DIALOGEX 0,0,391,281
+STYLE DS_SETFONT | DS_CENTER | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "GTX 10 Upscale Pack"
+FONT 10, "Segoe UI"
+BEGIN
+ ICON 10,-1,13,12,24,24
+ LTEXT "PASCAL    /    SPATIAL UPSCALING", -1,44,12,328,11
+ LTEXT "Le Mans Ultimate only     |     Direct3D 11     |     SDR",-1,44,26,330,12
+ GROUPBOX "FP32 filter",-1,12,46,367,63
+ CONTROL "Balanced     /     Five samples, sharper track markings",1010,"Button",WS_GROUP | WS_TABSTOP | BS_AUTORADIOBUTTON,23,63,347,14
+ CONTROL "Fast              /     One sample, lower texture cost",1011,"Button",BS_AUTORADIOBUTTON,23,83,347,14
+ LTEXT "Use a smaller window, e.g. 1600 x 900 on a 1080p screen. After you confirm, switch to LMU within 15 seconds. Stay in the driving view.",-1,15,122,360,29
+ LTEXT "Stop with Ctrl + Alt + F10 or switch away from LMU. Mouse clicks are not remapped. Stop before using menus.",-1,15,154,360,30
+ LTEXT "Waiting for permission.",1013,15,184,360,40
+ LTEXT "Experimental capture. No anti-cheat approval.",-1,15,246,217,20
+ PUSHBUTTON "Close",IDCANCEL,231,241,57,23
+ DEFPUSHBUTTON "Start...",1012,296,241,81,23
+END
